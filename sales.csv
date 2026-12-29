@@ -1,0 +1,156 @@
+id_pedido,data,cliente_id,produto,categoria,quantidade,preco_unitario,status
+PED_0001,2025-05-21,CLI_009,Mouse Sem Fio,Acessórios,1,120.0,Concluído
+PED_0002,2025-02-14,CLI_003,Mouse Sem Fio,Acessórios,5,120.0,CONCLUIDO 
+PED_0003,2025-04-22,CLI_039,Notebook Pro,Eletrônicos,1,4500.0,Concluído
+PED_0004,2025-04-12,CLI_035,Notebook Pro,Eletrônicos,5,4500.0,CONCLUIDO 
+PED_0005,2025-08-18,CLI_001,Webcam HD,Acessórios,2,280.0,CONCLUIDO 
+PED_0006,2025-06-24,CLI_014,Teclado Mecânico,Acessórios,4,350.0,Concluído
+PED_0007,2025-02-17,CLI_023,Mesa de Escritório,Móveis,1,850.0,concluido
+PED_0008,2025-05-16,CLI_030,Mesa de Escritório,Móveis,5,850.0,Cancelado
+PED_0009,2025-02-10,CLI_040,Mouse Sem Fio,Acessórios,4,120.0,CONCLUIDO 
+PED_0010,2025-04-09,CLI_003,Mesa de Escritório,Móveis,5,850.0,CONCLUIDO 
+PED_0011,2025-02-10,CLI_007,Monitor 27 pol,Eletrônicos,3,1600.0,cancelado
+PED_0012,2025-08-21,CLI_024,Webcam HD,Acessórios,3,280.0,CONCLUIDO 
+PED_0013,2025-07-01,CLI_018,Teclado Mecânico,Acessórios,3,350.0,Concluído
+PED_0014,2025-11-22,CLI_016,Mouse Sem Fio,Acessórios,5,120.0,Concluído
+PED_0015,2025-07-14,CLI_036,Teclado Mecânico,Acessórios,4,350.0,Concluído
+PED_0016,2025-01-29,CLI_003,Monitor 27 pol,Eletrônicos,3,1600.0,Concluído
+PED_0017,2025-05-18,CLI_037,Mesa de Escritório,Móveis,4,850.0,Concluído
+PED_0018,2025-12-02,CLI_030,Mesa de Escritório,Móveis,2,850.0,concluido
+PED_0019,2025-03-13,CLI_036,Teclado Mecânico,Acessórios,3,350.0,Concluído
+PED_0020,2025-08-08,CLI_026,Cadeira Ergonômica,Móveis,5,1100.0,cancelado
+PED_0021,2025-03-12,CLI_006,Mesa de Escritório,Móveis,2,850.0,concluido
+PED_0022,2025-03-20,CLI_028,Notebook Pro,Eletrônicos,1,4500.0,CONCLUIDO 
+PED_0023,2025-07-15,CLI_030,Mouse Sem Fio,Acessórios,4,120.0,CONCLUIDO 
+PED_0024,2025-01-06,CLI_008,Cadeira Ergonômica,Móveis,5,1100.0,CONCLUIDO 
+PED_0025,2025-02-27,CLI_011,Cadeira Ergonômica,Móveis,3,1100.0,Concluído
+PED_0026,2025-05-15,CLI_012,Headset Gamer,Acessórios,1,420.0,Pendente
+PED_0027,2025-11-24,CLI_013,Mouse Sem Fio,Acessórios,3,120.0,concluido
+PED_0028,2025-03-24,CLI_034,Teclado Mecânico,Acessórios,3,350.0,concluido
+PED_0029,2025-06-15,CLI_008,Notebook Pro,Eletrônicos,5,4500.0,concluido
+PED_0030,2025-05-03,CLI_037,Mesa de Escritório,Móveis,3,850.0,Concluído
+PED_0031,2025-09-06,CLI_035,Mouse Sem Fio,Acessórios,1,120.0,Cancelado
+PED_0032,2025-12-04,CLI_036,Teclado Mecânico,Acessórios,2,350.0,concluido
+PED_0033,2025-09-28,CLI_028,Teclado Mecânico,Acessórios,3,350.0,cancelado
+PED_0034,2025-12-20,CLI_020,Monitor 27 pol,Eletrônicos,5,1600.0,Concluído
+PED_0035,2025-08-13,CLI_029,Webcam HD,Acessórios,3,280.0,cancelado
+PED_0036,2025-04-26,CLI_002,Mouse Sem Fio,Acessórios,2,120.0,Concluído
+PED_0037,2025-04-23,CLI_004,Monitor 27 pol,Eletrônicos,5,1600.0,Concluído
+PED_0038,2025-01-17,CLI_005,Monitor 27 pol,Eletrônicos,1,1600.0,cancelado
+PED_0039,2025-12-09,CLI_035,Monitor 27 pol,Eletrônicos,3,1600.0,concluido
+PED_0040,2025-10-23,CLI_031,Teclado Mecânico,Acessórios,5,350.0,concluido
+PED_0041,2025-02-18,CLI_028,Webcam HD,Acessórios,2,280.0,Concluído
+PED_0042,2025-07-30,CLI_004,Mesa de Escritório,Móveis,4,850.0,concluido
+PED_0043,2025-07-26,CLI_007,Mouse Sem Fio,Acessórios,1,120.0,CONCLUIDO 
+PED_0044,2025-04-08,CLI_009,Monitor 27 pol,Eletrônicos,2,1600.0,concluido
+PED_0045,2025-05-23,CLI_005,Webcam HD,Acessórios,2,280.0,concluido
+PED_0046,2025-02-20,CLI_035,Headset Gamer,Acessórios,5,420.0,Concluído
+PED_0047,2025-05-02,CLI_032,Notebook Pro,Eletrônicos,1,4500.0,Concluído
+PED_0048,2025-07-25,CLI_011,Headset Gamer,Acessórios,2,420.0,Pendente
+PED_0049,2025-07-19,CLI_030,Webcam HD,Acessórios,1,280.0,Concluído
+PED_0050,2025-12-23,CLI_036,Cadeira Ergonômica,Móveis,4,1100.0,Pendente
+PED_0051,2025-04-08,CLI_004,Headset Gamer,Acessórios,2,420.0,Concluído
+PED_0052,2025-01-30,CLI_031,Notebook Pro,Eletrônicos,3,4500.0,Concluído
+PED_0053,2025-09-18,CLI_012,Teclado Mecânico,Acessórios,1,350.0,Concluído
+PED_0054,2025-02-04,CLI_016,Mouse Sem Fio,Acessórios,5,120.0,CONCLUIDO 
+PED_0055,2025-10-19,CLI_039,Webcam HD,Acessórios,1,280.0,Concluído
+PED_0056,2025-02-11,CLI_038,Notebook Pro,Eletrônicos,5,4500.0,concluido
+PED_0057,2025-04-15,CLI_021,Mesa de Escritório,Móveis,3,850.0,CONCLUIDO 
+PED_0058,2025-07-22,CLI_020,Monitor 27 pol,Eletrônicos,3,1600.0,Concluído
+PED_0059,2025-02-07,CLI_040,Headset Gamer,Acessórios,3,420.0,Concluído
+PED_0060,2025-10-03,CLI_017,Mouse Sem Fio,Acessórios,1,120.0,Concluído
+PED_0061,2025-02-05,CLI_024,Teclado Mecânico,Acessórios,3,350.0,cancelado
+PED_0062,2025-08-13,CLI_020,Cadeira Ergonômica,Móveis,2,1100.0,Cancelado
+PED_0063,2025-06-03,CLI_007,Notebook Pro,Eletrônicos,5,4500.0,Pendente
+PED_0064,2025-03-01,CLI_036,Teclado Mecânico,Acessórios,3,350.0,cancelado
+PED_0065,2025-05-25,CLI_022,Teclado Mecânico,Acessórios,3,350.0,CONCLUIDO 
+PED_0066,2025-09-16,CLI_004,Monitor 27 pol,Eletrônicos,3,1600.0,concluido
+PED_0067,2025-05-22,CLI_022,Mouse Sem Fio,Acessórios,4,120.0,Concluído
+PED_0068,2025-03-24,CLI_036,Teclado Mecânico,Acessórios,3,350.0,CONCLUIDO 
+PED_0069,2025-01-05,CLI_010,Webcam HD,Acessórios,5,280.0,Concluído
+PED_0070,2025-10-26,CLI_028,Notebook Pro,Eletrônicos,3,4500.0,CONCLUIDO 
+PED_0071,2025-06-07,CLI_003,Teclado Mecânico,Acessórios,1,350.0,concluido
+PED_0072,2025-12-16,CLI_007,Mesa de Escritório,Móveis,2,850.0,Concluído
+PED_0073,2025-07-28,CLI_010,Mesa de Escritório,Móveis,5,850.0,Pendente
+PED_0074,2025-04-01,CLI_002,Monitor 27 pol,Eletrônicos,2,1600.0,cancelado
+PED_0075,2025-07-30,CLI_016,Teclado Mecânico,Acessórios,3,350.0,Cancelado
+PED_0076,2025-12-26,CLI_003,Cadeira Ergonômica,Móveis,2,1100.0,Concluído
+PED_0077,2025-04-13,CLI_030,Headset Gamer,Acessórios,2,420.0,Cancelado
+PED_0078,2025-04-27,CLI_013,Mesa de Escritório,Móveis,3,850.0,Concluído
+PED_0079,2025-05-23,CLI_018,Webcam HD,Acessórios,3,280.0,cancelado
+PED_0080,2025-07-24,CLI_035,Mesa de Escritório,Móveis,5,850.0,CONCLUIDO 
+PED_0081,2025-03-01,CLI_017,Mesa de Escritório,Móveis,1,850.0,cancelado
+PED_0082,2025-05-16,CLI_039,Teclado Mecânico,Acessórios,5,350.0,Concluído
+PED_0083,2025-06-10,CLI_033,Webcam HD,Acessórios,3,280.0,concluido
+PED_0084,2025-10-23,CLI_003,Mouse Sem Fio,Acessórios,4,120.0,Concluído
+PED_0085,2025-09-24,CLI_035,Webcam HD,Acessórios,1,280.0,Pendente
+PED_0086,2025-08-09,CLI_022,Monitor 27 pol,Eletrônicos,3,1600.0,Concluído
+PED_0087,2025-06-03,CLI_027,Mesa de Escritório,Móveis,1,850.0,concluido
+PED_0088,2025-12-23,CLI_009,Mesa de Escritório,Móveis,4,850.0,Concluído
+PED_0089,2025-12-07,CLI_012,Monitor 27 pol,Eletrônicos,4,1600.0,Pendente
+PED_0090,2025-10-08,CLI_020,Cadeira Ergonômica,Móveis,4,1100.0,Cancelado
+PED_0091,2025-08-09,CLI_039,Cadeira Ergonômica,Móveis,2,1100.0,Cancelado
+PED_0092,2025-08-15,CLI_014,Mesa de Escritório,Móveis,4,850.0,concluido
+PED_0093,2025-12-04,CLI_033,Headset Gamer,Acessórios,2,420.0,Concluído
+PED_0094,2025-05-01,CLI_015,Mesa de Escritório,Móveis,1,850.0,CONCLUIDO 
+PED_0095,2025-01-13,CLI_031,Monitor 27 pol,Eletrônicos,2,1600.0,Concluído
+PED_0096,2025-08-01,CLI_037,Mouse Sem Fio,Acessórios,4,120.0,cancelado
+PED_0097,2025-09-11,CLI_010,Monitor 27 pol,Eletrônicos,4,1600.0,concluido
+PED_0098,2025-08-06,CLI_034,Notebook Pro,Eletrônicos,1,4500.0,Concluído
+PED_0099,2025-10-13,CLI_008,Headset Gamer,Acessórios,1,420.0,Concluído
+PED_0100,2025-08-26,CLI_036,Headset Gamer,Acessórios,2,420.0,CONCLUIDO 
+PED_0101,2025-11-10,CLI_033,Mesa de Escritório,Móveis,4,850.0,Cancelado
+PED_0102,2025-08-17,CLI_031,Webcam HD,Acessórios,5,280.0,cancelado
+PED_0103,2025-05-07,CLI_018,Headset Gamer,Acessórios,3,420.0,Cancelado
+PED_0104,2025-05-21,CLI_019,Headset Gamer,Acessórios,2,420.0,concluido
+PED_0105,2025-06-21,CLI_035,Monitor 27 pol,Eletrônicos,3,1600.0,concluido
+PED_0106,2025-03-19,CLI_010,Mouse Sem Fio,Acessórios,2,120.0,Concluído
+PED_0107,2025-08-01,CLI_035,Monitor 27 pol,Eletrônicos,1,1600.0,concluido
+PED_0108,2025-02-01,CLI_027,Headset Gamer,Acessórios,4,420.0,Concluído
+PED_0109,2025-12-23,CLI_037,Webcam HD,Acessórios,5,280.0,Concluído
+PED_0110,2025-01-04,CLI_020,Webcam HD,Acessórios,4,280.0,Pendente
+PED_0111,2025-10-03,CLI_035,Webcam HD,Acessórios,4,280.0,CONCLUIDO 
+PED_0112,2025-04-23,CLI_032,Monitor 27 pol,Eletrônicos,4,1600.0,Concluído
+PED_0113,2025-06-22,CLI_026,Notebook Pro,Eletrônicos,4,4500.0,CONCLUIDO 
+PED_0114,2025-03-07,CLI_035,Teclado Mecânico,Acessórios,4,350.0,Pendente
+PED_0115,2025-10-31,CLI_002,Notebook Pro,Eletrônicos,4,4500.0,CONCLUIDO 
+PED_0116,2025-03-11,CLI_012,Mouse Sem Fio,Acessórios,4,120.0,cancelado
+PED_0117,2025-07-14,CLI_030,Notebook Pro,Eletrônicos,3,4500.0,concluido
+PED_0118,2025-07-14,CLI_027,Mesa de Escritório,Móveis,3,850.0,Concluído
+PED_0119,2025-08-29,CLI_035,Cadeira Ergonômica,Móveis,1,1100.0,Concluído
+PED_0120,2025-04-25,CLI_003,Notebook Pro,Eletrônicos,3,4500.0,CONCLUIDO 
+PED_0121,2025-04-13,CLI_040,Notebook Pro,Eletrônicos,2,4500.0,Cancelado
+PED_0122,2025-03-06,CLI_008,Teclado Mecânico,Acessórios,2,350.0,concluido
+PED_0123,2025-12-25,CLI_024,Monitor 27 pol,Eletrônicos,4,1600.0,Concluído
+PED_0124,2025-11-07,CLI_008,Teclado Mecânico,Acessórios,5,350.0,Pendente
+PED_0125,2025-02-25,CLI_020,Teclado Mecânico,Acessórios,3,350.0,CONCLUIDO 
+PED_0126,2025-04-12,CLI_016,Webcam HD,Acessórios,4,280.0,Concluído
+PED_0127,2025-12-17,CLI_008,Mouse Sem Fio,Acessórios,3,120.0,CONCLUIDO 
+PED_0128,2025-09-30,CLI_024,Notebook Pro,Eletrônicos,3,4500.0,concluido
+PED_0129,2025-11-28,CLI_027,Mouse Sem Fio,Acessórios,5,120.0,concluido
+PED_0130,2025-08-10,CLI_030,Headset Gamer,Acessórios,1,420.0,Pendente
+PED_0131,2025-04-01,CLI_018,Teclado Mecânico,Acessórios,4,350.0,CONCLUIDO 
+PED_0132,2025-08-12,CLI_038,Headset Gamer,Acessórios,4,420.0,Cancelado
+PED_0133,2025-05-06,CLI_006,Cadeira Ergonômica,Móveis,3,1100.0,Cancelado
+PED_0134,2025-05-05,CLI_037,Cadeira Ergonômica,Móveis,4,1100.0,Cancelado
+PED_0135,2025-01-15,CLI_021,Webcam HD,Acessórios,3,280.0,concluido
+PED_0136,2025-04-19,CLI_017,Teclado Mecânico,Acessórios,4,350.0,concluido
+PED_0137,2025-11-02,CLI_018,Mesa de Escritório,Móveis,3,850.0,CONCLUIDO 
+PED_0138,2025-04-08,CLI_027,Notebook Pro,Eletrônicos,5,4500.0,Concluído
+PED_0139,2025-05-04,CLI_032,Headset Gamer,Acessórios,5,420.0,CONCLUIDO 
+PED_0140,2025-02-17,CLI_026,Headset Gamer,Acessórios,1,420.0,Concluído
+PED_0141,2025-12-06,CLI_031,Monitor 27 pol,Eletrônicos,3,1600.0,CONCLUIDO 
+PED_0142,2025-10-09,CLI_030,Mesa de Escritório,Móveis,4,850.0,concluido
+PED_0143,2025-05-09,CLI_013,Cadeira Ergonômica,Móveis,3,1100.0,Concluído
+PED_0144,2025-10-02,CLI_012,Mesa de Escritório,Móveis,1,850.0,Pendente
+PED_0145,2025-09-05,CLI_038,Monitor 27 pol,Eletrônicos,2,1600.0,Concluído
+PED_0146,2025-04-10,CLI_024,Cadeira Ergonômica,Móveis,1,1100.0,Concluído
+PED_0147,2025-01-08,CLI_009,Teclado Mecânico,Acessórios,3,350.0,CONCLUIDO 
+PED_0148,2025-01-28,CLI_009,Cadeira Ergonômica,Móveis,1,1100.0,CONCLUIDO 
+PED_0149,2025-01-07,CLI_031,Headset Gamer,Acessórios,1,420.0,CONCLUIDO 
+PED_0150,2025-06-24,CLI_004,Headset Gamer,Acessórios,4,420.0,Concluído
+PED_0001,2025-05-21,CLI_009,Mouse Sem Fio,Acessórios,1,120.0,Concluído
+PED_0002,2025-02-14,CLI_003,Mouse Sem Fio,Acessórios,5,120.0,CONCLUIDO 
+PED_0003,2025-04-22,CLI_039,Notebook Pro,Eletrônicos,1,4500.0,Concluído
+PED_0004,2025-04-12,CLI_035,Notebook Pro,Eletrônicos,5,4500.0,CONCLUIDO 
+PED_0005,2025-08-18,CLI_001,Webcam HD,Acessórios,2,280.0,CONCLUIDO 
